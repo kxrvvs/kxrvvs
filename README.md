@@ -1,16 +1,16 @@
-## Hi there 👋
+## Hello there!
 
-<!--
-**kxrvvs/kxrvvs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+What I Do:
+- Computer diagnostics and repair - hardware and software troubleshooting
+- CAD - Design functional parts using Onshape, Solidworks, FreeCAD
+- 3D printing - printer tinkering and calibration, filament profile tuning
+- Arduino / ESP32 / Raspberry Pi - build and solder small practical electronic and automation projects
+- Battery pack work  - welding, BMS integration, silicone waterproofing
+- Scooter maintenance and repair
+- Programming fundamentals
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Current Interests:
+- Python development
+- Technical project documentation
+- Networking fundamentals
+- Electronic circuit design
