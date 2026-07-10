@@ -1,6 +1,6 @@
 ## Hello there!
 
-What I Do:
+#### What I Do:
 - Computer diagnostics and repair - hardware and software troubleshooting
 - CAD - Design functional parts using Onshape, Solidworks, FreeCAD
 - 3D printing - printer tinkering and calibration, filament profile tuning
@@ -9,7 +9,7 @@ What I Do:
 - Scooter maintenance and repair
 - Programming fundamentals
 
-Current Interests:
+#### Current Interests:
 - Python development
 - Technical project documentation
 - Networking fundamentals
