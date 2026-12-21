@@ -10,7 +10,6 @@
 - Programming fundamentals
 
 #### Current Interests:
-- Abusing GPT-6
 - Python development
 - Technical project documentation
 - Networking fundamentals
